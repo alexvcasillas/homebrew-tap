@@ -3,28 +3,28 @@
 class CurlRunner < Formula
   desc "Run HTTP request suites defined in YAML, on libcurl"
   homepage "https://www.curl-runner.com"
-  version "2.14.0"
+  version "2.15.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/alexvcasillas/curl-runner/releases/download/@curl-runner/cli@2.14.0/curl-runner-cli-2.14.0-darwin-arm64.tar.gz"
-      sha256 "45db2cfe272f716629ee647332b77745dd52f1fcaefea3c537c677e72833d056"
+      url "https://github.com/alexvcasillas/curl-runner/releases/download/@curl-runner/cli@2.15.0/curl-runner-cli-2.15.0-darwin-arm64.tar.gz"
+      sha256 "ff96fce31a3c81eb2efc7a00298056acccda4af52b8bd5b297d410c37617dec6"
     end
     on_intel do
-      url "https://github.com/alexvcasillas/curl-runner/releases/download/@curl-runner/cli@2.14.0/curl-runner-cli-2.14.0-darwin-x64.tar.gz"
-      sha256 "56cae4130ca8df522b0f6190d8fc9b086af358aad17185c4e0e6646022db0780"
+      url "https://github.com/alexvcasillas/curl-runner/releases/download/@curl-runner/cli@2.15.0/curl-runner-cli-2.15.0-darwin-x64.tar.gz"
+      sha256 "21387c3c4f643cf8632f0a8aa84ae27d596d2b5d94d462281971e0ca466c58d6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/alexvcasillas/curl-runner/releases/download/@curl-runner/cli@2.14.0/curl-runner-cli-2.14.0-linux-arm64.tar.gz"
-      sha256 "dcd557dfc2ae57a89b7feb38e702f516705e8d5de87506a7c0eb46241637cffa"
+      url "https://github.com/alexvcasillas/curl-runner/releases/download/@curl-runner/cli@2.15.0/curl-runner-cli-2.15.0-linux-arm64.tar.gz"
+      sha256 "4614379c70d814930182b41cb38ae36adba46b22bf58ddb9585b449c2519f173"
     end
     on_intel do
-      url "https://github.com/alexvcasillas/curl-runner/releases/download/@curl-runner/cli@2.14.0/curl-runner-cli-2.14.0-linux-x64.tar.gz"
-      sha256 "1b063b52cc2aeacf095f8aa5fe4b135511a630ebfc0bb43dbe3faa98fe195e6a"
+      url "https://github.com/alexvcasillas/curl-runner/releases/download/@curl-runner/cli@2.15.0/curl-runner-cli-2.15.0-linux-x64.tar.gz"
+      sha256 "1786f66007169404fb170f47bf7431c67f620bacce618b5de2cd86d3311578c7"
     end
   end
 
